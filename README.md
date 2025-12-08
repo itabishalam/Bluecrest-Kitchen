@@ -1,29 +1,28 @@
-# Bluecrest-Kitchen - Restaurant Website
+🍽️ Restaurant Table Booking UI
 
-A clean, modern restaurant website built with React + Vite. Designed with an off-white palette and a calming blue hue to create a light, aesthetic dining experience. Perfect for showcasing menu items, ambience, and improving customer engagement with an easy table booking system.
+A modern, elegant restaurant booking interface built with React. Designed to feel premium, fast, and user-friendly — perfect for cafes, bars, rooftops, lounges, and fine-dining places that want seamless table reservations.
+
+This UI component includes a fully styled booking form with date/time controls, guest selection chips, quick occasion presets, and a responsive layout that adapts gracefully across devices.
+
+In short: class meets conversion.
+Customers book faster, restaurants smile wider. 😌
 
 ✨ Features
-
-Minimal & elegant UI
-
-Hero section with strong call-to-action
-
-Responsive navigation
-
-Interactive menu display
-
-Gallery showcasing ambience & interiors
-
-Customer reviews/testimonials
-
-Table booking form with validation
-
-Fully responsive layout
+Feature	Status
+Glassmorphic booking form	✔️
+Guest selector buttons (not dropdown)	✔️
+Occasion preset chips for quick input	✔️
+Mobile-friendly layout	✔️
+Validation (incl. 10-digit phone check)	✔️
+Disallow past dates	✔️
+Ready to integrate with backend/API/WhatsApp	✔️
 
 🛠 Tech Stack
 
-React + Vite
+React
 
-CSS (custom styling)
+CSS (custom design, glass UI ready)
 
-Vanilla JS for interactions
+Hooks for form state + animations
+
+Fully componentized & production-friendly
