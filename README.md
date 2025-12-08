@@ -1,28 +1,27 @@
-🍽️ Restaurant Table Booking UI
+🍽 Restaurant Table Booking UI
 
-A modern, elegant restaurant booking interface built with React. Designed to feel premium, fast, and user-friendly — perfect for cafes, bars, rooftops, lounges, and fine-dining places that want seamless table reservations.
+A modern, elegant React-based table reservation interface designed for restaurants, cafes, rooftop bars, lounges, and fine-dining spaces.
+Built with a focus on smooth UX, premium design, and faster conversions.
 
-This UI component includes a fully styled booking form with date/time controls, guest selection chips, quick occasion presets, and a responsive layout that adapts gracefully across devices.
+This component includes a fully styled booking form with date/time input, guest selector buttons, occasion preset chips, and responsive layout that feels right at home in real production websites.
 
-In short: class meets conversion.
-Customers book faster, restaurants smile wider. 😌
+Class meets conversion. Customers book faster — restaurants smile wider. 😌
 
 ✨ Features
 Feature	Status
-Glassmorphic booking form	✔️
-Guest selector buttons (not dropdown)	✔️
-Occasion preset chips for quick input	✔️
-Mobile-friendly layout	✔️
-Validation (incl. 10-digit phone check)	✔️
+Glassmorphic booking form UI	✔️
+Guest selector buttons (pill style)	✔️
+Occasion preset chips for quick notes	✔️
+Mobile-friendly responsive layout	✔️
+Phone validation (10-digit check)	✔️
 Disallow past dates	✔️
-Ready to integrate with backend/API/WhatsApp	✔️
-
+Ready to integrate with WhatsApp/API backend	✔️
 🛠 Tech Stack
 
 React
 
-CSS (custom design, glass UI ready)
+CSS (custom glass UI theme)
 
-Hooks for form state + animations
+React hooks for state & animations
 
-Fully componentized & production-friendly
+Fully componentized & production-ready
